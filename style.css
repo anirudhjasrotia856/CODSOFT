@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#333;
+    line-height:1.6;
+}
+
+
+header{
+    background:#31373c;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+section{
+    width:80%;
+    margin:40px auto;
+    background:rgba(151, 188, 183, 0.923);
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2{
+    margin-bottom:20px;
+    color:#0077cc;
+  text-align:center;
+}
+
+#about{
+    text-align: center;
+    justify-content: center;
+}
+
+#about img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+#skills ul{
+    list-style:none;
+   display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+#skills li{
+    background:#0077cc;
+    color:white;
+    display:inline-block;
+    padding:10px 15px;
+    margin:8px;
+    border-radius:5px;
+    
+}
+
+.project-card{
+    border:1px solid #ddd;
+    margin-top:20px;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+}
+
+.project-card h3{
+    margin:15px 0;
+}
+
+#resume{
+    text-align:center;
+}
+.btn{
+    display:inline-block;
+    background:#0077cc;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:5px;
+    
+}
+
+.btn:hover{
+    background:#bf3535;
+}
+
+#contact p{
+    margin:10px 0;
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
